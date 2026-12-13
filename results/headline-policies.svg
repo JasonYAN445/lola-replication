@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 396" role="img" aria-labelledby="title desc">
+<title id="title">Change in simulated clicks relative to UCB</title>
+<desc id="desc">LOLA stays above UCB across the seven budgets. The greedy predictor falls below UCB at the three largest budgets.</desc>
+<rect width="940" height="396" rx="12" fill="#fafaf7"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#485664">
+<text x="28" y="41" font-size="23" font-weight="bold" fill="#162e41">Change in simulated clicks relative to UCB</text>
+<text x="910" y="40" text-anchor="end">3,259 held-out tests</text>
+<path d="M80 325H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="330" text-anchor="end">-4%</text>
+<path d="M80 290H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="295" text-anchor="end">-2%</text>
+<path d="M80 255H698" stroke="#8496a3" fill="none"/>
+<text x="64" y="260" text-anchor="end">0%</text>
+<path d="M80 220H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="225" text-anchor="end">2%</text>
+<path d="M80 185H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="190" text-anchor="end">4%</text>
+<path d="M80 150H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="155" text-anchor="end">6%</text>
+<path d="M80 115H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="120" text-anchor="end">8%</text>
+<path d="M80 80H698" stroke="#dce1e1" fill="none"/>
+<text x="64" y="85" text-anchor="end">10%</text>
+<text x="80" y="352" text-anchor="middle">50</text>
+<text x="112.5" y="352" text-anchor="middle">100</text>
+<text x="177.5" y="352" text-anchor="middle">200</text>
+<text x="307.5" y="352" text-anchor="middle">400</text>
+<text x="437.5" y="352" text-anchor="middle">600</text>
+<text x="567.5" y="352" text-anchor="middle">800</text>
+<text x="697.5" y="352" text-anchor="middle">1,000</text>
+<text x="389" y="381" text-anchor="middle">Budget per original headline (γ)</text>
+<text x="716" y="260" >UCB baseline</text>
+<polyline points="80,84.95 112.5,125.83 177.5,158.58 307.5,191.60 437.5,210.95 567.5,222.02 697.5,235.97" stroke="#006b65" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<circle cx="80" cy="84.95" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+9.72%</title></circle>
+<circle cx="112.5" cy="125.83" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+7.38%</title></circle>
+<circle cx="177.5" cy="158.58" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+5.51%</title></circle>
+<circle cx="307.5" cy="191.60" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+3.62%</title></circle>
+<circle cx="437.5" cy="210.95" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+2.52%</title></circle>
+<circle cx="567.5" cy="222.02" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+1.88%</title></circle>
+<circle cx="697.5" cy="235.97" r="4.7" fill="#006b65" stroke="white" stroke-width="1.5"><title>+1.09%</title></circle>
+<text x="716" y="240.967" fill="#006b65" font-weight="bold" font-size="18">LOLA  +1.09%</text>
+<polyline points="80,103.17 112.5,154.42 177.5,192.88 307.5,245.66 437.5,272.96 567.5,296.02 697.5,307.71" stroke="#b04425" stroke-width="3.5" stroke-linejoin="round" fill="none" stroke-dasharray="8 5"/>
+<circle cx="80" cy="103.17" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>+8.68%</title></circle>
+<circle cx="112.5" cy="154.42" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>+5.75%</title></circle>
+<circle cx="177.5" cy="192.88" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>+3.55%</title></circle>
+<circle cx="307.5" cy="245.66" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>+0.53%</title></circle>
+<circle cx="437.5" cy="272.96" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>-1.03%</title></circle>
+<circle cx="567.5" cy="296.02" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>-2.34%</title></circle>
+<circle cx="697.5" cy="307.71" r="4.7" fill="#b04425" stroke="white" stroke-width="1.5"><title>-3.01%</title></circle>
+<text x="716" y="312.712" fill="#b04425" font-weight="bold" font-size="18">Greedy  -3.01%</text>
+</g>
+</svg>

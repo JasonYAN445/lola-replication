@@ -1,0 +1,166 @@
+{
+ "q": {
+  "0.05": 0.5497390879164517,
+  "0.1": 0.4056345192354929,
+  "0.2": 0.2758572192239832
+ },
+ "n_val": 1612,
+ "n_test": 3259,
+ "gate": {
+  "0.05": {
+   "coverage_test": 0.9542804541270329,
+   "coverage_by_year": {
+    "2013": 0.9673340358271865,
+    "2014": 0.9516728624535316,
+    "2015": 0.936768149882904
+   },
+   "share_tests_skipped": 0.028536360846885548,
+   "error_rate_among_skipped": 0.3655913978494624,
+   "mean_set_size": 3.8076096962258363,
+   "mean_K": 4.477140227063517,
+   "share_arms_pruned": 0.14954423959975327
+  },
+  "0.1": {
+   "coverage_test": 0.8965940472537588,
+   "coverage_by_year": {
+    "2013": 0.9251844046364595,
+    "2014": 0.8890069038767924,
+    "2015": 0.8665105386416861
+   },
+   "share_tests_skipped": 0.07517643448910709,
+   "error_rate_among_skipped": 0.37142857142857144,
+   "mean_set_size": 3.333231052470083,
+   "mean_K": 4.477140227063517,
+   "share_arms_pruned": 0.2554999657323007
+  },
+  "0.2": {
+   "coverage_test": 0.7977907333537895,
+   "coverage_by_year": {
+    "2013": 0.821917808219178,
+    "2014": 0.786510886882634,
+    "2015": 0.7939110070257611
+   },
+   "share_tests_skipped": 0.19146977600490947,
+   "error_rate_among_skipped": 0.47115384615384615,
+   "mean_set_size": 2.7293648358392146,
+   "mean_K": 4.477140227063517,
+   "share_arms_pruned": 0.39037763004591874
+  }
+ },
+ "sim": {
+  "100": {
+   "oracle": {
+    "clicks_per_period": 0.0833854965735911,
+    "share_traffic_off_best": 0.0
+   },
+   "UCB": {
+    "clicks_per_period": 0.0669049810780403,
+    "share_traffic_off_best": 0.7126694537728737
+   },
+   "LOLA": {
+    "clicks_per_period": 0.07197606627799939,
+    "share_traffic_off_best": 0.6015486715555254
+   },
+   "Gate-LOLA a=0.05": {
+    "clicks_per_period": 0.07197811189526442,
+    "share_traffic_off_best": 0.6011600758458411
+   },
+   "Gate-LOLA a=0.1": {
+    "clicks_per_period": 0.07203436637005219,
+    "share_traffic_off_best": 0.6000534576108562
+   },
+   "Gate-LOLA a=0.2": {
+    "clicks_per_period": 0.07202516109235961,
+    "share_traffic_off_best": 0.599854933406438
+   },
+   "Gate-UCB a=0.05": {
+    "clicks_per_period": 0.06887593331287714,
+    "share_traffic_off_best": 0.6737251273616157
+   },
+   "Gate-UCB a=0.1": {
+    "clicks_per_period": 0.06996215608059729,
+    "share_traffic_off_best": 0.6488230187558541
+   },
+   "Gate-UCB a=0.2": {
+    "clicks_per_period": 0.07104224199652244,
+    "share_traffic_off_best": 0.6241450209032965
+   }
+  },
+  "400": {
+   "oracle": {
+    "clicks_per_period": 0.08379743275033243,
+    "share_traffic_off_best": 0.0
+   },
+   "UCB": {
+    "clicks_per_period": 0.07086018205993659,
+    "share_traffic_off_best": 0.6374538528316543
+   },
+   "LOLA": {
+    "clicks_per_period": 0.07354147489004807,
+    "share_traffic_off_best": 0.5735897128366801
+   },
+   "Gate-LOLA a=0.05": {
+    "clicks_per_period": 0.07359005830009205,
+    "share_traffic_off_best": 0.5709867955132161
+   },
+   "Gate-LOLA a=0.1": {
+    "clicks_per_period": 0.07366267771299989,
+    "share_traffic_off_best": 0.5688575149064493
+   },
+   "Gate-LOLA a=0.2": {
+    "clicks_per_period": 0.07362202106985782,
+    "share_traffic_off_best": 0.5683392730678729
+   },
+   "Gate-UCB a=0.05": {
+    "clicks_per_period": 0.07223381405339063,
+    "share_traffic_off_best": 0.6027221118040804
+   },
+   "Gate-UCB a=0.1": {
+    "clicks_per_period": 0.07292574409328016,
+    "share_traffic_off_best": 0.5847779453087522
+   },
+   "Gate-UCB a=0.2": {
+    "clicks_per_period": 0.0735437762094712,
+    "share_traffic_off_best": 0.5757663970940992
+   }
+  },
+  "1000": {
+   "oracle": {
+    "clicks_per_period": 0.08360049094814362,
+    "share_traffic_off_best": 0.0
+   },
+   "UCB": {
+    "clicks_per_period": 0.07380576864068733,
+    "share_traffic_off_best": 0.5599986292920291
+   },
+   "LOLA": {
+    "clicks_per_period": 0.07469970338549657,
+    "share_traffic_off_best": 0.5417571105475977
+   },
+   "Gate-LOLA a=0.05": {
+    "clicks_per_period": 0.07481108724557636,
+    "share_traffic_off_best": 0.5363375139926437
+   },
+   "Gate-LOLA a=0.1": {
+    "clicks_per_period": 0.07482581568988443,
+    "share_traffic_off_best": 0.5340487058232242
+   },
+   "Gate-LOLA a=0.2": {
+    "clicks_per_period": 0.0746472333026491,
+    "share_traffic_off_best": 0.5397041098393986
+   },
+   "Gate-UCB a=0.05": {
+    "clicks_per_period": 0.07472486447785619,
+    "share_traffic_off_best": 0.533334247138647
+   },
+   "Gate-UCB a=0.1": {
+    "clicks_per_period": 0.07513869285056766,
+    "share_traffic_off_best": 0.5271233408722271
+   },
+   "Gate-UCB a=0.2": {
+    "clicks_per_period": 0.07517142272680782,
+    "share_traffic_off_best": 0.5310803920224796
+   }
+  }
+ }
+}
